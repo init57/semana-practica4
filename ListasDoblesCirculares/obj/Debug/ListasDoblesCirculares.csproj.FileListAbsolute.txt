@@ -1,0 +1,10 @@
+C:\ListasDoblesCirculares\ListasDoblesCirculares\obj\Debug\ListasDoblesCirculares.csproj.AssemblyReference.cache
+C:\ListasDoblesCirculares\ListasDoblesCirculares\obj\Debug\ListasDoblesCirculares.csproj.CoreCompileInputs.cache
+C:\ListasDoblesCirculares\ListasDoblesCirculares\bin\Debug\ListasDoblesCirculares.exe.config
+C:\ListasDoblesCirculares\ListasDoblesCirculares\bin\Debug\ListasDoblesCirculares.exe
+C:\ListasDoblesCirculares\ListasDoblesCirculares\bin\Debug\ListasDoblesCirculares.pdb
+C:\ListasDoblesCirculares\ListasDoblesCirculares\bin\Debug\BibliotecaDeclases.dll
+C:\ListasDoblesCirculares\ListasDoblesCirculares\bin\Debug\BibliotecaDeclases.pdb
+C:\ListasDoblesCirculares\ListasDoblesCirculares\obj\Debug\ListasDo.24782BC0.Up2Date
+C:\ListasDoblesCirculares\ListasDoblesCirculares\obj\Debug\ListasDoblesCirculares.exe
+C:\ListasDoblesCirculares\ListasDoblesCirculares\obj\Debug\ListasDoblesCirculares.pdb

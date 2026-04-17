@@ -1,0 +1,6 @@
+C:\ListasDoblesCirculares\BibliotecaDeclases\obj\Debug\BibliotecaDeclases.csproj.AssemblyReference.cache
+C:\ListasDoblesCirculares\BibliotecaDeclases\obj\Debug\BibliotecaDeclases.csproj.CoreCompileInputs.cache
+C:\ListasDoblesCirculares\BibliotecaDeclases\bin\Debug\BibliotecaDeclases.dll
+C:\ListasDoblesCirculares\BibliotecaDeclases\bin\Debug\BibliotecaDeclases.pdb
+C:\ListasDoblesCirculares\BibliotecaDeclases\obj\Debug\BibliotecaDeclases.dll
+C:\ListasDoblesCirculares\BibliotecaDeclases\obj\Debug\BibliotecaDeclases.pdb

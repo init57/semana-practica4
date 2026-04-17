@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BibliotecaDeclases/BibliotecaDeclases.csproj" />
+  <Project Path="ListasDoblesCirculares/ListasDoblesCirculares.csproj" />
+</Solution>
